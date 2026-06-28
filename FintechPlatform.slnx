@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FintechPlatform.API/FintechPlatform.API.csproj" />
+    <Project Path="src/FintechPlatform.Application/FintechPlatform.Application.csproj" />
+    <Project Path="src/FintechPlatform.Domain/FintechPlatform.Domain.csproj" />
+    <Project Path="src/FintechPlatform.Infrastructure/FintechPlatform.Infrastructure.csproj" />
+  </Folder>
+</Solution>
